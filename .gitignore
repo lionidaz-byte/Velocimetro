@@ -1,0 +1,13 @@
+# Binarios compilados (subirlos como GitHub Release, no en el historial)
+*.apk
+*.aab
+
+# Temporales de Office
+~$*
+
+# Caches y salidas de build
+**/.gradle/
+**/.dart_tool/
+**/build/
+.idea/
+*.iml
